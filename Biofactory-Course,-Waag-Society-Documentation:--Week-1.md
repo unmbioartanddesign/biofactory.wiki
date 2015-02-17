@@ -2,9 +2,6 @@ Spring 2015 Biofactory Course, Waag Society
 
 # Documentation: Week 1: February 17 Growing Microbes
 
-To try: <br>
-Photobacterium Phosphoreum <br>
-
 Some local research:<br>
 Bacteria bloom [add image of great salt lake/spiral jetty] <br>
 
@@ -16,3 +13,6 @@ Used for incubating reptile eggs
 
 Incubator 2 [add image]<br>
 Used for food dehydration
+
+To try: <br>
+Photobacterium Phosphoreum <br>
