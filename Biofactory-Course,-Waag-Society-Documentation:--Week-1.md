@@ -31,3 +31,9 @@ Used for food dehydration, temperature not extremely accurate<br>
 
 To try: <br>
 Photobacterium Phosphoreum <br>
+[http://www.carolina.com/bacteria/bioluminescent-bacterium-kit/154750.pr?catId=&mCat=&sCat=&ssCat=&question=bioluminscent+bacteria](http://www.carolina.com/bacteria/bioluminescent-bacterium-kit/154750.pr?catId=&mCat=&sCat=&ssCat=&question=bioluminscent+bacteria)<br>
+[http://www.carolina.com/fungi/bioluminescent-fungus-kit/155798.pr?_requestid=1180515](http://www.carolina.com/fungi/bioluminescent-fungus-kit/155798.pr?_requestid=1180515)
+
+To research<br>
+Maurizio Montalti<br>
+Charlotte Jarvis<br>
