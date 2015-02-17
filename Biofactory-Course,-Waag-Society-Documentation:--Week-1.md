@@ -6,10 +6,8 @@ Bacteria bloom [add image of great salt lake/spiral jetty] <br>
 Growing Microbial Cellulose [add images of SCOBY]<br>
 
 
-Incubator 1 [add image]
-
+Incubator 1 [add image]<br>
 Used for incubating reptile eggs
 
-Incubator 2 [add image]
-
+Incubator 2 [add image]<br>
 Used for food dehydration
