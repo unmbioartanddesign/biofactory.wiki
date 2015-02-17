@@ -1,4 +1,4 @@
-Spring 2015 Biofactory Course, Waag Society
+[Spring 2015 Biofactory Course, Waag Society](https://github.com/unmbioartanddesign/biofactory/wiki)
 
 # Documentation: Week 1: February 17 Growing Microbes and Incubator Hack<br>
 
