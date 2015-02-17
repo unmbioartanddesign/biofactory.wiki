@@ -31,10 +31,13 @@ Maurizio Montalti<br>
 Charlotte Jarvis<br>
 May the Horse Live Within Me<br>
 
+Techniques to research<br>
+Use pressure cooker to prepare agar plates (youtube)<br>
+
 ## Incubator Hack<br>
 Incubators we already have <br>
 Incubator 1 <br>
-Used for incubating reptile eggs<br>
+Used for incubating reptile eggs, portable, reliable and effective<br>
 <a href="https://www.flickr.com/photos/andreapolli/9324381870" title="P1180153 by Andrea Polli, on Flickr"><img src="https://farm8.staticflickr.com/7425/9324381870_6f1f06dcff_z.jpg" width="640" height="360" alt="P1180153"></a><br>
 
 Incubator 2 <br>
@@ -42,4 +45,4 @@ Used for food dehydration, temperature setting not precise requires thermometer 
 <img src = "http://ecx.images-amazon.com/images/I/61cYvF6e3uL._SY355_.jpg">
 [http://www.amazon.com/gp/product/B005L11GCE/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1](http://www.amazon.com/gp/product/B005L11GCE/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 
-Test basic circuits and arduino code<br>
+Test basic circuits and arduino code from course materials<br>
