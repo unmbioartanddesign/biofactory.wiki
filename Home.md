@@ -1,7 +1,7 @@
 Welcome to the biofactory wiki!
 
 Spring 2015 Biofactory Course, Waag Society
-Syllabus
+[Syllabus](http://biohackacademy.github.io)
 
-Notes and updates:
+Documentation:
 Week 1: February 17
