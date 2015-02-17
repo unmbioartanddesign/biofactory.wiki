@@ -17,6 +17,8 @@ Some Experiments: <br>
 Growing Microbial Cellulose <br>
 Kombucha SCOBY Screen 2013<br>
 <a href="https://www.flickr.com/photos/andreapolli/10411872093" title="P1190637 by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3760/10411872093_d107b58310_z.jpg" width="640" height="360" alt="P1190637"></a><br>
+Kombucha SCOBY Gloves 2013<br>
+<a href="https://www.flickr.com/photos/andreapolli/9503862657" title="P1190277 by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3829/9503862657_bbfcd6a7c8_z.jpg" width="640" height="360" alt="P1190277"></a><br>
 
 Incubator 1 [add image]<br>
 Used for incubating reptile eggs
