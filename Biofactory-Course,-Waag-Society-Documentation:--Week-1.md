@@ -2,8 +2,8 @@ Spring 2015 Biofactory Course, Waag Society
 
 # Documentation: Week 1: February 17 Growing Bacteria
 
-Bacteria bloom [add image of great salt lake/spiral jetty]****
-Growing Microbial Cellulose [add images of SCOBY]****
+Bacteria bloom [add image of great salt lake/spiral jetty] <br>
+Growing Microbial Cellulose [add images of SCOBY]<br>
 
 
 Incubator 1 [add image]
