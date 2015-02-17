@@ -46,3 +46,4 @@ Used for food dehydration, temperature setting not precise requires thermometer 
 [http://www.amazon.com/gp/product/B005L11GCE/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1](http://www.amazon.com/gp/product/B005L11GCE/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 
 Test basic circuits and arduino code from course materials<br>
+Download sketch up files<br>
