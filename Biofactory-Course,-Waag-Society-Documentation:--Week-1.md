@@ -13,9 +13,10 @@ Other references:<br>
 [http://www.livescience.com/26675-salt-loving-microbes-lake.html](http://www.livescience.com/26675-salt-loving-microbes-lake.html)<br>
 [http://www.npr.org/2013/04/26/179224937/great-salt-lake-is-no-dead-sea](http://www.npr.org/2013/04/26/179224937/great-salt-lake-is-no-dead-sea)
 
-
 Some Experiments: <br>
-Growing Microbial Cellulose [add images of Kombucha SCOBY]<br>
+Growing Microbial Cellulose <br>
+Kombucha SCOBY Screen 2013<br>
+<a href="https://www.flickr.com/photos/andreapolli/10411872093" title="P1190637 by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3760/10411872093_d107b58310_z.jpg" width="640" height="360" alt="P1190637"></a><br>
 
 Incubator 1 [add image]<br>
 Used for incubating reptile eggs
