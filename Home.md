@@ -1,4 +1,4 @@
-Welcome to the biofactory wiki!
+# Welcome to the Biofactory wiki!
 
 Spring 2015 Biofactory Course, Waag Society
 [Syllabus](http://biohackacademy.github.io)
