@@ -2,9 +2,14 @@ Spring 2015 Biofactory Course, Waag Society
 
 # Documentation: Week 1: February 17 Growing Microbes
 
-Bacteria bloom [add image of great salt lake/spiral jetty] <br>
-Growing Microbial Cellulose [add images of SCOBY]<br>
+To try: <br>
+Photobacterium Phosphoreum <br>
 
+Some local research:<br>
+Bacteria bloom [add image of great salt lake/spiral jetty] <br>
+
+Some Experiments: <br>
+Growing Microbial Cellulose [add images of Kombucha SCOBY]<br>
 
 Incubator 1 [add image]<br>
 Used for incubating reptile eggs
