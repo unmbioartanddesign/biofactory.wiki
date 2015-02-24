@@ -1,4 +1,4 @@
-# Welcome to the Biofactory wiki - New Mexico!
+# Welcome to the Biofactory wiki - New Mexico Partnership!
 
 Spring 2015 Biofactory Course, Waag Society
 [Syllabus](http://biohackacademy.github.io)
