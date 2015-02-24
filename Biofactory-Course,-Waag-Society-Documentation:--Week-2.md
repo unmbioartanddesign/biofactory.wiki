@@ -7,6 +7,17 @@ Notes:<br>
 Tulips have a larger genome than humans because of extensive cross-breeding<br>
 Photosystem II Protein is a solar energy collector<br>
 Protein crystal diffraction was the method used by Watson and Crick to determine that DNA had the structure of a double helix<br>
+
+## Optics and the Cell <br>
+Notes:<br>
+Microbial Art website<br>
+Organoids: Intestine wall repair<br>
+Howard Boland: Cellular Propeller<br>
+Maurizio Montalti<br>
+Micropia exhibition at the Zoo in The Netherlands<br>
+6 Day Goodbye Poems of Ophelia<br>
+Slime mold growing public transport system of Tokyo
+
 Microscopy & Optics theory
 Open Source licensing & publishing
 Microscope design
@@ -29,9 +40,22 @@ I became an 'early adopter' for the product which was supposed to be an alternat
 Inside of security webcam:<br>
 <a href="https://www.flickr.com/photos/andreapolli/16429345907" title="4-P1240647 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8610/16429345907_5a77716e0c_z.jpg" width="640" height="360" alt="4-P1240647"></a>
 
-## Incubator Experiment<br>
+## Incubator experiment:<br>
 I wanted to try drying biomass in the dehydrator to see how these might be used as an art medium. I used blended biomass from fruit (pineapple and apple) and created sheets of bright colors that can be cut and used like colored paper for art and design applications.  I would like to try to get these thinner and experiment with using a cnc cutter.<br>
 very colorful:<br>
 <a href="https://www.flickr.com/photos/andreapolli/16450463889" title="1-P1240644 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8625/16450463889_b5be40ddc8_z.jpg" width="640" height="604" alt="1-P1240644"></a><br>
 also delicious!<br>
-<a href="https://www.flickr.com/photos/andreapolli/16449077088" title="2-P1240645 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8682/16449077088_4a2b994b87_z.jpg" width="640" height="388" alt="2-P1240645"></a>
+<a href="https://www.flickr.com/photos/andreapolli/16449077088" title="2-P1240645 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8682/16449077088_4a2b994b87_z.jpg" width="640" height="388" alt="2-P1240645"></a><br>
+
+## Microbes in our collection:<br>
+From the local homebrew store:<br>
+<a href="https://www.flickr.com/photos/andreapolli/16635496311" title="9-P1240654 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8611/16635496311_03ab476fe4_z.jpg" width="360" height="640" alt="9-P1240654"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/16610995186" title="5-P1240659 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8636/16610995186_b0f514d921_z.jpg" width="360" height="640" alt="5-P1240659"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/16610996036" title="4-P1240662 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8659/16610996036_cde5e262f1_z.jpg" width="640" height="360" alt="4-P1240662"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/16610996846" title="3-P1240665 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8647/16610996846_7f68968477_z.jpg" width="360" height="640" alt="3-P1240665"></a><br>
+Bulk yeast from the local health food store:<br>
+<a href="https://www.flickr.com/photos/andreapolli/16450752649" title="2-P1240667 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8568/16450752649_dd45c3ae5a_z.jpg" width="640" height="360" alt="2-P1240667"></a><br>
+From [Cultures For Health online store](http://www.culturesforhealth.com)<br>
+<a href="https://www.flickr.com/photos/andreapolli/16635497551" title="8-P1240656 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8653/16635497551_fe111a31a7_z.jpg" width="640" height="360" alt="8-P1240656"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/16635919122" title="7-P1240657 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8575/16635919122_72dc4db14b_z.jpg" width="640" height="360" alt="7-P1240657"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/16014625354" title="6-P1240658 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8599/16014625354_b7662cc9c1_z.jpg" width="640" height="360" alt="6-P1240658"></a>
