@@ -1,6 +1,6 @@
 [Spring 2015 Biofactory Course, Waag Society](https://github.com/unmbioartanddesign/biofactory/wiki)
 
-# Documentation: Week 1: February 24 Microscope Hack<br>
+# Documentation: Week 2: February 24 Microscope Hack<br>
 
 ## Growing Microbes<br>
 Some local research:<br>
