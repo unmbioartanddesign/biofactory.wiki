@@ -3,7 +3,10 @@
 # Documentation: Week 2: February 24 Microbial Physiology and Microscopes<br>
 
 ## Microbial physiology & Nutrient diversity <br>
+Notes:<br>
 Tulips have a larger genome than humans because of extensive cross-breeding<br>
+Photosystem II Protein is a solar energy collector<br>
+Protein crystal diffraction was the method used by Watson and Crick to determine that DNA had the structure of a double helix<br>
 Microscopy & Optics theory
 Open Source licensing & publishing
 Microscope design
