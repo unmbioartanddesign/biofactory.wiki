@@ -25,13 +25,7 @@ Notes:<br>
 ## Open Source licensing & publishing<br>
 Notes: <br>
 Biocommons initiative<br>
-
-Microscope design
-Microscopy practical
-Preparing microscope slides
-Operating a microscope
-Gram Staining
-Loeffler Methylene Blue Staining<br>
+Great book about ownership of your own cells in the US called [The Immortal Life of Henrietta Lacks](http://en.wikipedia.org/wiki/The_Immortal_Life_of_Henrietta_Lacks)<br>
 
 ## Some Local Research:<br>
 ### AOBiome and the Human Microbiome<br>
