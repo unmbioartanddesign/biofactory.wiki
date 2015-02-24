@@ -8,7 +8,7 @@ Tulips have a larger genome than humans because of extensive cross-breeding<br>
 Photosystem II Protein is a solar energy collector<br>
 Protein crystal diffraction was the method used by Watson and Crick to determine that DNA had the structure of a double helix<br>
 
-## Optics and the Cell <br>
+## Optics and the Cell in Art<br>
 Notes:<br>
 Microbial Art website<br>
 Organoids: Intestine wall repair<br>
@@ -18,7 +18,9 @@ Micropia exhibition at the Zoo in The Netherlands<br>
 6 Day Goodbye Poems of Ophelia<br>
 Slime mold growing public transport system of Tokyo
 
-Microscopy & Optics theory
+## Microscopy & Optics<br>
+Notes:<br>
+[Great animation about early microscopy](http://www.nytimes.com/2014/09/16/opinion/animated-life-seeing-the-invisible.html)<br>
 Open Source licensing & publishing
 Microscope design
 Microscopy practical
@@ -27,7 +29,7 @@ Operating a microscope
 Gram Staining
 Loeffler Methylene Blue Staining<br>
 
-Some local research:<br>
+## Some Local Research:<br>
 AOBiome and the Human Microbiome<br>
 A commercial cosmetic product based on bacteria became public about 6 months ago in the US called [AOBiome](https://www.aobiome.com/aobiomes-core-ip).  AOBiome looks, feels and tastes like water, but each bottle of "AO+ Refreshing Cosmetic Mist" contains billions of cultivated [Nitrosomonas Eutropha](http://en.wikipedia.org/wiki/Nitrosomonas_eutropha), an ammonia-oxidizing bacteria (AOB) that is commonly found in dirt and untreated water.
 <br>
