@@ -1,6 +1,6 @@
 [Spring 2015 Biofactory Course, Waag Society](https://github.com/unmbioartanddesign/biofactory/wiki)
 
-# Documentation: Week 2: February 24 Microbial Physiology and Microscopes<br>
+# Documentation: Week 2: Microbial Physiology and Microscopes<br>
 
 ## Microbial physiology & Nutrient diversity <br>
 Notes:<br>
