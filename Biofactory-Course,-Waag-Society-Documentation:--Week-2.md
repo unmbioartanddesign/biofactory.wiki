@@ -21,7 +21,11 @@ Slime mold growing public transport system of Tokyo
 ## Microscopy & Optics<br>
 Notes:<br>
 [Great animation about early microscopy](http://www.nytimes.com/2014/09/16/opinion/animated-life-seeing-the-invisible.html)<br>
-Open Source licensing & publishing
+
+## Open Source licensing & publishing<br>
+Notes: <br>
+Biocommons initiative<br>
+
 Microscope design
 Microscopy practical
 Preparing microscope slides
@@ -30,13 +34,16 @@ Gram Staining
 Loeffler Methylene Blue Staining<br>
 
 ## Some Local Research:<br>
-AOBiome and the Human Microbiome<br>
+### AOBiome and the Human Microbiome<br>
 A commercial cosmetic product based on bacteria became public about 6 months ago in the US called [AOBiome](https://www.aobiome.com/aobiomes-core-ip).  AOBiome looks, feels and tastes like water, but each bottle of "AO+ Refreshing Cosmetic Mist" contains billions of cultivated [Nitrosomonas Eutropha](http://en.wikipedia.org/wiki/Nitrosomonas_eutropha), an ammonia-oxidizing bacteria (AOB) that is commonly found in dirt and untreated water.
 <br>
 I became an 'early adopter' for the product which was supposed to be an alternative to soap.  Significantly, although the product was originally designed for medical/health purposes, the laws for the approval of medicine in the US from the FDA are much more strict than those for cosmetic products (despite the fact that people put cosmetics on skin daily), so they released the product for cosmetic use. <br>
 [New York Times Article about AOBiome](http://www.nytimes.com/2014/05/25/magazine/my-no-soap-no-shampoo-bacteria-rich-hygiene-experiment.html?_r=0)<br>
 [AOBiome Research Links](https://www.aobiome.com/research-links)<br>
 <a href="https://www.flickr.com/photos/andreapolli/16635627502" title="6-P1240650 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8669/16635627502_0f9d17abb3_z.jpg" width="360" height="640" alt="6-P1240650"></a><br>
+
+### Biocurious Bioprinter Community Project<br>
+The Biocurious hacker group in San Francisco is working on a [Bioprinter Community Project](http://biocurious.org/projects/bioprinter/) with great links and an instructable<br>
 
 ## Microscope Hack<br>
 Inside of security webcam:<br>
@@ -49,7 +56,7 @@ very colorful:<br>
 also delicious!<br>
 <a href="https://www.flickr.com/photos/andreapolli/16449077088" title="2-P1240645 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8682/16449077088_4a2b994b87_z.jpg" width="640" height="388" alt="2-P1240645"></a><br>
 
-## Microbes in our collection:<br>
+## Microbes currently in our collection:<br>
 From the local homebrew store:<br>
 <a href="https://www.flickr.com/photos/andreapolli/16635496311" title="9-P1240654 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8611/16635496311_03ab476fe4_z.jpg" width="360" height="640" alt="9-P1240654"></a><br>
 <a href="https://www.flickr.com/photos/andreapolli/16610995186" title="5-P1240659 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8636/16610995186_b0f514d921_z.jpg" width="360" height="640" alt="5-P1240659"></a><br>
