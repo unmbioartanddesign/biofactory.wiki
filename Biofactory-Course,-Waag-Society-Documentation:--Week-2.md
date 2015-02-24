@@ -23,3 +23,12 @@ I became an 'early adopter' for the product which was supposed to be an alternat
 
 
 ## Microscope Hack<br>
+Inside of security webcam:<br>
+<a href="https://www.flickr.com/photos/andreapolli/16429345907" title="4-P1240647 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8610/16429345907_5a77716e0c_z.jpg" width="640" height="360" alt="4-P1240647"></a>
+
+## Incubator Experiment<br>
+I wanted to try drying biomass in the dehydrator to see how these might be used as an art medium. I used blended biomass from fruit (pineapple and apple) and created sheets of bright colors that can be cut and used like colored paper for art and design applications.  I would like to try to get these thinner and experiment with using a cnc cutter.<br>
+ver colorful:<br>
+<a href="https://www.flickr.com/photos/andreapolli/16450463889" title="1-P1240644 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8625/16450463889_b5be40ddc8_z.jpg" width="640" height="604" alt="1-P1240644"></a><br>
+also delicious!<br>
+<a href="https://www.flickr.com/photos/andreapolli/16449077088" title="2-P1240645 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8682/16449077088_4a2b994b87_z.jpg" width="640" height="388" alt="2-P1240645"></a>
