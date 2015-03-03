@@ -39,6 +39,8 @@ Notes:<br>
 
 ## SketchUp <br>
 'Components' good for duplication of complex elements<br>
+Can import OpenSCAD models into SketchUp<br>
+Install svg export plug-in for laser cutter (on SketchUp version 8 only)<br>
 
 ## OpenSCAD <br>
 Parametric design tool<br>
