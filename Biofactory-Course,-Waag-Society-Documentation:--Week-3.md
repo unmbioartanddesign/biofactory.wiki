@@ -3,22 +3,22 @@
 # Documentation: Week 3: 2D & 3D Design<br>
 
 ## Digital Fabrication & Materials - what we have at UNM! <br>
-Notes: (* have easy access, *2 to purchase/make for lab, *3 available outside lab) <br>
+Notes: (*1 have easy access, *2 to purchase/make for lab, *3 available outside lab) <br>
 [http://fablab.waag.org/projects](http://fablab.waag.org/projects)<br>
 [http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
 *2 Laser cutter<br>
 *3 Milling machine: waag has large and small, small can run unattended(?) - we have access to 4'X3' shopbot<br>
 *2 3D printers<br>
-* Vinyl cutter<br>
-* Sewing machine<br>
-* Incubator<br>
-* Microscopes<br>
-* Soldering station/micrometers<br>
+*1 Vinyl cutter<br>
+*1 Sewing machine<br>
+*1 Incubator<br>
+*1 Microscopes<br>
+*1 Soldering station/micrometers<br>
 *2 Centrifuge/microcentrifuge<br>
 *2 Autoclave<br>
-* Laminar (sterile) hood<br>
+*1 Laminar (sterile) hood<br>
 *2 Thermal cycler<br>
-* Pressure cooker<br>
+*1 Pressure cooker<br>
 *2 Refrigerator<br>
 
 ## Construction <br>
