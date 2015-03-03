@@ -23,6 +23,11 @@ Notes: (* have easy access, ** to purchase/make for lab, ***available outside la
 Notes:<br>
 Optimizing material<br>
 [http://www.flexiblestream.org/project/50-digital-wood-joints](http://www.flexiblestream.org/project/50-digital-wood-joints)<br>
+Materials (for laser cutter/milling machine):<br>
+Cardboard<br>
+Wood (mdf) <br>
+Plastics - hdpe - do not lasercut pvc, do not use lexan (like acrylic) <br>
+[http://www.boedeker.com/burntest.htm](http://www.boedeker.com/burntest.htm)<br>
 
 ## SketchUp <br>
 Notes:<br>
