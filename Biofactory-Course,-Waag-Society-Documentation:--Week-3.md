@@ -3,10 +3,10 @@
 # Documentation: Week 3: 2D & 3D Design<br>
 
 ## Digital Fabrication & Materials <br>
-Notes: (* have easy access, ** to purchase for lab, ***available with permission outside lab) <br>
+Notes: (* have easy access, ** to purchase/make for lab, ***available outside lab) <br>
 [http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
 **Laser cutter<br>
-***Milling machine: large and small, small can run unattended(?) - we have 4'X3'<br>
+***Milling machine: they have large and small, small can run unattended(?) - we have access to 4'X3'<br>
 **3D printers<br>
 *Vinyl cutter<br>
 *Sewing machine<br>
