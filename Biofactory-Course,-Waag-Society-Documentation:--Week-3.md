@@ -46,7 +46,6 @@ Notes:<br>
 ## Lasercutting <br>
 Notes:<br>
  
-
 ## Some Local Research:<br>
 ### Local NM FabLabs and Maker Groups<br>
 [http://saap.unm.edu/about/the-building/fablab.html](http://saap.unm.edu/about/the-building/fablab.html)<br>
