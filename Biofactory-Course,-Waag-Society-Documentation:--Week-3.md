@@ -28,7 +28,7 @@ Optimizing material<br>
 Materials (for laser cutter/milling machine):<br>
 * Cardboard<br>
 * Wood (mdf not good for liquid material) <br>
-* Plastics - hdpe - do not lasercut pvc, do not use lexan (like acrylic but not) <br>
+* Plastics - hdpe - do not lasercut pvc, do not use lexan (like acrylic but not), abs plastic has a higher melting temperature for sterilization <br>
 [http://www.boedeker.com/burntest.htm](http://www.boedeker.com/burntest.htm)<br>
 
 ## 3D Printing, Biology and Sculpture<br>
