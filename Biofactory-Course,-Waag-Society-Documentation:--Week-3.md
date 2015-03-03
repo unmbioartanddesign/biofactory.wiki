@@ -3,12 +3,16 @@
 # Documentation: Week 3: 2D & 3D Design<br>
 
 ## Digital Fabrication & Materials <br>
-Notes:<br>
+Notes: (* have easy access, ** to purchase) <br>
 [http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
 Laser cutter<br>
-Milling machine: large can run unattended(?)<br>
+Milling machine: large and small, small can run unattended(?)<br>
 3D printers<br>
-Vinyl cutter<br>
+*Vinyl cutter<br>
+*Sewing machine<br>
+*Incubator<br>
+*Microscopes<br>
+*Soldering station<br>
 
 ## Construction <br>
 Notes:<br>
