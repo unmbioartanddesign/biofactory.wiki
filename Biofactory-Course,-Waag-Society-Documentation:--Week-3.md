@@ -4,6 +4,11 @@
 
 ## Digital Fabrication & Materials <br>
 Notes:<br>
+[http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
+Laser cutter<br>
+Milling machine: large can run unattended(?)<br>
+3D printers<br>
+Vinyl cutter<br>
 
 ## Construction <br>
 Notes:<br>
