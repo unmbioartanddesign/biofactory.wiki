@@ -22,6 +22,7 @@ Notes: (* have easy access, ** to purchase/make for lab, ***available outside la
 ## Construction <br>
 Notes:<br>
 Optimizing material<br>
+[http://www.flexiblestream.org/project/50-digital-wood-joints](http://www.flexiblestream.org/project/50-digital-wood-joints)<br>
 
 ## SketchUp <br>
 Notes:<br>
