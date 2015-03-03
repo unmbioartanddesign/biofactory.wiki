@@ -7,7 +7,7 @@ Notes: (* have easy access, ** to purchase/make for lab, ***available outside la
 [http://fablab.waag.org/projects](http://fablab.waag.org/projects)<br>
 [http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
 **Laser cutter<br>
-***Milling machine: they have large and small, small can run unattended(?) - we have access to 4'X3'<br>
+***Milling machine: waag has large and small, small can run unattended(?) - we have access to 4'X3' shopbot<br>
 **3D printers<br>
 *Vinyl cutter<br>
 *Sewing machine<br>
@@ -18,7 +18,8 @@ Notes: (* have easy access, ** to purchase/make for lab, ***available outside la
 **Autoclave<br>
 *Laminar (sterile) hood<br>
 **Thermal cycler<br>
-*Pressure cooker
+*Pressure cooker<br>
+**Refrigerator<br>
 
 ## Construction <br>
 Notes:<br>
