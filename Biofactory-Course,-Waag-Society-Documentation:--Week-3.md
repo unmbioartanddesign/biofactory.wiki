@@ -38,19 +38,9 @@ Notes:<br>
 * Haseeb Ahmed<br>
 
 ## SketchUp <br>
-Notes:<br>
 
 ## OpenSCAD <br>
-Notes:<br>
-
-## Practicals <br>
-Notes:<br>
-
-## 3D Printing <br>
-Notes:<br>
-
-## Lasercutting <br>
-Notes:<br>
+Parametric design tool<br>
  
 ## Some Local Research:<br>
 ### NM FabLabs and Maker Groups<br>
