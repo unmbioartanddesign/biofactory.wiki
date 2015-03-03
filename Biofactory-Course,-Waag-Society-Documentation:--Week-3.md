@@ -31,6 +31,12 @@ Materials (for laser cutter/milling machine):<br>
 * Plastics - hdpe - do not lasercut pvc, do not use lexan (like acrylic but not) <br>
 [http://www.boedeker.com/burntest.htm](http://www.boedeker.com/burntest.htm)<br>
 
+## 3D Printing, Biology and Sculpture<br>
+Notes:<br>
+* Henrick Menne<br>
+* Allison Kudla<br>
+* Haseeb Ahmed<br>
+
 ## SketchUp <br>
 Notes:<br>
 
