@@ -2,7 +2,7 @@
 
 # Documentation: Week 3: 2D & 3D Design<br>
 
-## Digital Fabrication & Materials <br>
+## Digital Fabrication & Materials - what we have! <br>
 Notes: (* have easy access, ** to purchase/make for lab, ***available outside lab) <br>
 [http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
 **Laser cutter<br>
