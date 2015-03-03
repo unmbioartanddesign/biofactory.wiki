@@ -38,6 +38,7 @@ Notes:<br>
 * Haseeb Ahmed<br>
 
 ## SketchUp <br>
+'Components' good for duplication of complex elements<br>
 
 ## OpenSCAD <br>
 Parametric design tool<br>
