@@ -4,6 +4,7 @@
 
 ## Digital Fabrication & Materials - what we have! <br>
 Notes: (* have easy access, ** to purchase/make for lab, ***available outside lab) <br>
+[http://fablab.waag.org/projects](http://fablab.waag.org/projects)<br>
 [http://fablab.waag.org/machines](http://fablab.waag.org/machines)<br>
 **Laser cutter<br>
 ***Milling machine: they have large and small, small can run unattended(?) - we have access to 4'X3'<br>
