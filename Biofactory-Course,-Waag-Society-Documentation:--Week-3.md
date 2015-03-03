@@ -28,7 +28,7 @@ Optimizing material<br>
 Materials (for laser cutter/milling machine):<br>
 Cardboard<br>
 Wood (mdf) <br>
-Plastics - hdpe - do not lasercut pvc, do not use lexan (like acrylic) <br>
+Plastics - hdpe - do not lasercut pvc, do not use lexan (like acrylic but not) <br>
 [http://www.boedeker.com/burntest.htm](http://www.boedeker.com/burntest.htm)<br>
 
 ## SketchUp <br>
