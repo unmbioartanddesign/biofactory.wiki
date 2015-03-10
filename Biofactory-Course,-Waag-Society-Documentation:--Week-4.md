@@ -58,8 +58,11 @@ Notes:<br>
 ## Sterile Hood design <br>
  
 ## Some Local Research:<br>
-## Paul Vanouse visit to Neo Rio New Mexico during ISEA2012<br>
+
+### Paul Vanouse visit to Neo Rio New Mexico during ISEA2012<br>
 * Presented People's PCR with organisms that grow in hot springs in area<br>
-## Work with Cripps Lab 2014<br>
-## Sterile hood I built 2 summers ago with salvaged material<br>
+
+### Work with Cripps Lab 2014<br>
+
+### Sterile hood I built 2 summers ago with salvaged material<br>
 <a href="https://www.flickr.com/photos/andreapolli/9417066712" title="P1180694 by Andrea Polli, on Flickr"><img src="https://farm8.staticflickr.com/7439/9417066712_0c65533c8b.jpg" width="500" height="281" alt="P1180694"></a>
