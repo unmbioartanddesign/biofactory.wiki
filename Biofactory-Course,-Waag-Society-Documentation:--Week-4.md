@@ -63,6 +63,12 @@ Notes:<br>
 * Presented People's PCR with organisms that grow in hot springs in area<br>
 
 ### Work with Cripps Lab 2014<br>
+* Cripps lab is a Drosophila (Fruit Fly) lab at our University studying muscle sell development,  we did a small experiment with cross-breeding<br>
+<a href="https://www.flickr.com/photos/andreapolli/15423095520" title="photo by Elizabeth Shores by Andrea Polli, on Flickr"><img src="https://farm6.staticflickr.com/5610/15423095520_3bfbc1bcf9.jpg" width="500" height="375" alt="photo by Elizabeth Shores"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/15606005901" title="photo by Elizabeth Shores by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3946/15606005901_172df7b06f.jpg" width="375" height="500" alt="photo by Elizabeth Shores"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/15422574438" title="photo by Elizabeth Shores by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3934/15422574438_8e7ec00244.jpg" width="500" height="375" alt="photo by Elizabeth Shores"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/14987943044" title="photo by Elizabeth Shores by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3947/14987943044_62b334d1cd.jpg" width="500" height="375" alt="photo by Elizabeth Shores"></a><br>
+
 
 ### Sterile hood I built 2 summers ago with salvaged material<br>
 <a href="https://www.flickr.com/photos/andreapolli/9417066712" title="P1180694 by Andrea Polli, on Flickr"><img src="https://farm8.staticflickr.com/7439/9417066712_0c65533c8b.jpg" width="500" height="281" alt="P1180694"></a>
