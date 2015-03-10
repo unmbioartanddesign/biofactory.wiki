@@ -4,12 +4,12 @@
 
 ## Biohacking/Reading and Writing DNA overview<br>
 Notes: <br>
-*polymerase chain reaction (PCR)<br>
-*MinION and ION Torrent<br>
-*reading and writing DNA (synthesis.cc)<br>
-*1983 first transgenic plant<br>
-*1984 oncogene mouse<br>
-*Richard Pell Center for Postnatural History<br>
+* polymerase chain reaction (PCR)<br>
+* MinION and ION Torrent<br>
+* reading and writing DNA (synthesis.cc)<br>
+* 1983 first transgenic plant<br>
+* 1984 oncogene mouse<br>
+* Richard Pell Center for Postnatural History<br>
 
 
 ## Biological safety instructions <br>
