@@ -36,7 +36,15 @@ Notes: <br>
 
 ## Biological safety instructions <br>
 Notes:<br>
-
+* Infection with a pathogen is the biggest risk, mouth most likely pathway<br>
+* Level 1 organisms - well know regarded as safe<br>
+* Level 2 - cure available<br>
+* Levels 3 and 4 - no known cure<br>
+* Global Harmonized System Labels or NFPA Safety Diamonds<br>
+* Material Safety Data Sheet MSDS<br>
+* Kill organisms with 10% hypochlorite bleach, ethanol, pressure cooker<br>
+* Use special glass broom and trash container<br>
+* Never mix bleach and vinegar (or other acid)<br>
 
 ## 3D Printing, Biology and Sculpture<br>
 Notes:<br>
