@@ -59,8 +59,13 @@ Notes:<br>
  
 ## Some Local Research:<br>
 
-### Paul Vanouse visit to Neo Rio New Mexico during ISEA2012<br>
-* Presented People's PCR with organisms that grow in hot springs in area<br>
+### Paul Vanouse was invited to do a project at Neo Rio in New Mexico during ISEA2012<br>
+* Presented a workshop with People's PCR with organisms that grow in hot springs in area<br>
+<a href="https://www.flickr.com/photos/andreapolli/8044043657" title="P1140881 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8178/8044043657_d1e9d2190d.jpg" width="500" height="281" alt="P1140881"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/8044055454" title="P1140887 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8457/8044055454_3123d8c633.jpg" width="500" height="281" alt="P1140887"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/8044052854" title="P1140872 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8458/8044052854_809b956ed8.jpg" width="500" height="281" alt="P1140872"></a><br>
+<a href="https://www.flickr.com/photos/andreapolli/8044041675" title="P1140877 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8038/8044041675_550f117bac.jpg" width="500" height="281" alt="P1140877"></a><br>
+
 
 ### Work with Cripps Lab 2014<br>
 * Cripps lab is a Drosophila (Fruit Fly) lab at our University studying muscle sell development,  we did a small experiment with cross-breeding<br>
