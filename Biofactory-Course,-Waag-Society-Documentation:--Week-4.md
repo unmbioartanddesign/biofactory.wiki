@@ -46,12 +46,20 @@ Notes:<br>
 * Use special glass broom and trash container<br>
 * Never mix bleach and vinegar (or other acid)<br>
 
-## 3D Printing, Biology and Sculpture<br>
+## Sterile Hoods, Bio reactors and Allowed Spaces<br>
 Notes:<br>
+* Maja Smrekar Metatransformation<br>
+* Spela Petric and Maja Smrekar Circadian Drift - rats adapt to human light schedule<br>
+* Adam Zaretsky Glovebox<br>
+* Eat Me [https://vimeo.com/7672827](https://vimeo.com/7672827)<br>
+* Wim Delvoye Cloaca<br>
+* Jennifer Willet, Kira O'Reilly<br>
 
 ## Sterile Hood design <br>
  
 ## Some Local Research:<br>
 ### Paul Vanouse visit to Neo Rio New Mexico during ISEA2012<br>
 * Presented People's PCR with organisms that grow in hot springs in area<br>
-* Work with Cripps Lab 2014<br>
+### Work with Cripps Lab 2014<br>
+### Sterile hood I built 2 summers ago with salvaged material<br>
+<a href="https://www.flickr.com/photos/andreapolli/9417066712" title="P1180694 by Andrea Polli, on Flickr"><img src="https://farm8.staticflickr.com/7439/9417066712_0c65533c8b.jpg" width="500" height="281" alt="P1180694"></a>
