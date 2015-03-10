@@ -4,16 +4,15 @@
 
 ## Biohacking History overview<br>
 Notes: <br>
-* polymerase chain reaction (PCR)<br>
 * MinION and ION Torrent<br>
-* reading and writing DNA (synthesis.cc)<br>
+* Reading and writing DNA (synthesis.cc)<br>
 * 1983 first transgenic plant<br>
 * 1984 oncogene mouse<br>
 * Richard Pell Center for Postnatural History<br>
 * Critical Art Ensemble, Free Range Grain 2003<br>
 * DIYBio 2008<br>
 * Hackteria 2009<br>
-* Paul Vanouse People's PCR 2009<br>
+* Paul Vanouse People's PCR (polymerase chain reaction) 2009<br>
 * Kay Aull <br>
 * Ellen Jorgenson Genspace 2010<br>
 * Meredith Patterson Biopunk Manifesto 2011<br>
@@ -23,6 +22,12 @@ Notes: <br>
 * Immunity Project 2014<br>
 * [biohacklabs.org](biohacklabs.org) <br>
 * Hacteria Labs mailing list <br>
+
+## Biohack Academy Garagem FabLab Sao Paolo
+Notes: <br>
+* working with national companies<br>
+* high school students<br>
+* home-made lenses - the keeling lab suggestions van leeuwenhoek<br>
 
 ## Biological safety instructions <br>
 Notes:<br>
@@ -35,3 +40,4 @@ Notes:<br>
 ## Some Local Research:<br>
 ### Paul Vanouse visit to Neo Rio New Mexico during ISEA2012<br>
 * Presented People's PCR with organisms that grow in hot springs in area<br>
+* Work with Cripps Lab 2014<br>
