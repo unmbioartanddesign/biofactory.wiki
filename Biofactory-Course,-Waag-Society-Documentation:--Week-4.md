@@ -59,7 +59,7 @@ Notes:<br>
  
 ## Some Local Research:<br>
 
-### Paul Vanouse was invited to do a project at Neo Rio in New Mexico during ISEA2012<br>
+### We invited Paul Vanouse to do a project at Neo Rio in New Mexico during ISEA2012<br>
 * Presented a workshop with People's PCR with organisms that grow in hot springs in area<br>
 <a href="https://www.flickr.com/photos/andreapolli/8044043657" title="P1140881 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8178/8044043657_d1e9d2190d.jpg" width="500" height="281" alt="P1140881"></a><br>
 <a href="https://www.flickr.com/photos/andreapolli/8044055454" title="P1140887 by Andrea Polli, on Flickr"><img src="https://farm9.staticflickr.com/8457/8044055454_3123d8c633.jpg" width="500" height="281" alt="P1140887"></a><br>
