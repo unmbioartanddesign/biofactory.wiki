@@ -75,5 +75,5 @@ Notes:<br>
 <a href="https://www.flickr.com/photos/andreapolli/14987943044" title="photo by Elizabeth Shores by Andrea Polli, on Flickr"><img src="https://farm4.staticflickr.com/3947/14987943044_62b334d1cd.jpg" width="500" height="375" alt="photo by Elizabeth Shores"></a><br>
 
 
-### Sterile hood I built 2 summers ago with salvaged material<br>
+### Sterile hood I built with salvaged material<br>
 <a href="https://www.flickr.com/photos/andreapolli/9417066712" title="P1180694 by Andrea Polli, on Flickr"><img src="https://farm8.staticflickr.com/7439/9417066712_0c65533c8b.jpg" width="500" height="281" alt="P1180694"></a>
