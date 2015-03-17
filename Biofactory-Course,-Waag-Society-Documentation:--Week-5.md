@@ -2,7 +2,7 @@
 
 # Documentation: Week 5: Centrifuge<br>
 
-## DNA overview<br>
+## Growth and Production overview<br>
 Notes: <br>
 * Respiration: glycolysis pathways to create ATP (oxygen required)<br>
 * Fermentation: not as efficient but does not require oxygen (anaerobic)<br>
@@ -12,7 +12,10 @@ Notes: <br>
 * Open DropBot: electrowetting, droplet moves through electrodes [https://www.youtube.com/watch?v=DJgvBoygmgk](https://www.youtube.com/watch?v=DJgvBoygmgk)<br>
 * Chemostats<br>
 * Single use/disposable bioreactors<br>
-* 
+ 
+## Centrifuge Design<br>
+Notes: <br>
+* do not test with rotor attached!<br>
 
 ## Some Local Research:<br>
 
@@ -25,7 +28,6 @@ Notes: <br>
 * Edible Architecture [http://www.mediamatic.net/366092/nl/proposal-mycotecture-and-edible-architecture](http://www.mediamatic.net/366092/nl/proposal-mycotecture-and-edible-architecture)<br>
 * Phil Ross [http://billhoss.phpwebhosting.com](http://billhoss.phpwebhosting.com)<br>
 <img src = "http://www.foodrepublic.com/sites/default/files/imagecache/enlarge/mycotecture-philip-ross(1).jpeg"><br>
-*
 
 ### Thanks to Garagem for initial link to cell phone microscope hacks, here are some more<br>
 * [http://www.instructables.com/id/10-Smartphone-to-digital-microscope-conversion/](http://www.instructables.com/id/10-Smartphone-to-digital-microscope-conversion/)<br>
