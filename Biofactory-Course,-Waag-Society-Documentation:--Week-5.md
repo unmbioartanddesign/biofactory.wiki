@@ -24,10 +24,10 @@ Notes: <br>
 * Human burial using mushroom shrouds [http://www.mediamatic.net/240132/en/bodies-of-change](http://www.mediamatic.net/240132/en/bodies-of-change)<br>
 * Edible Architecture [http://www.mediamatic.net/366092/nl/proposal-mycotecture-and-edible-architecture](http://www.mediamatic.net/366092/nl/proposal-mycotecture-and-edible-architecture)<br>
 * Phil Ross [http://billhoss.phpwebhosting.com](http://billhoss.phpwebhosting.com)<br>
-<img src = "http://billhoss.phpwebhosting.com/ross/typo3temp/9b4da1588d.jpg"><br>
+<img src = "http://www.foodrepublic.com/sites/default/files/imagecache/enlarge/mycotecture-philip-ross(1).jpeg"><br>
 *
 
-### Thanks to Garagem for initial link to smartphone microscope hacks, here are some more<br>
+### Thanks to Garagem for initial link to cell phone microscope hacks, here are some more<br>
 * [http://www.instructables.com/id/10-Smartphone-to-digital-microscope-conversion/](http://www.instructables.com/id/10-Smartphone-to-digital-microscope-conversion/)<br>
 * [http://www.wired.com/2011/03/diy-cellphone-microscope/](http://www.wired.com/2011/03/diy-cellphone-microscope/)<br>
 * [http://www.sciencebuddies.org/science-fair-projects/project_ideas/Photo_p024.shtml#materials](http://www.sciencebuddies.org/science-fair-projects/project_ideas/Photo_p024.shtml#materials)<br>
