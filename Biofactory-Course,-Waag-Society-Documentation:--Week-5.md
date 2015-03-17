@@ -23,7 +23,10 @@ Notes: <br>
 * Myco Design Lab [http://www.mediamatic.net/366472/en/myco-design-lab](http://www.mediamatic.net/366472/en/myco-design-lab)<br>
 * Human burial using mushroom shrouds [http://www.mediamatic.net/240132/en/bodies-of-change](http://www.mediamatic.net/240132/en/bodies-of-change)<br>
 * Edible Architecture [http://www.mediamatic.net/366092/nl/proposal-mycotecture-and-edible-architecture](http://www.mediamatic.net/366092/nl/proposal-mycotecture-and-edible-architecture)<br>
-* 
+* Phil Ross [http://billhoss.phpwebhosting.com](http://billhoss.phpwebhosting.com)<br>
+<img src = "http://billhoss.phpwebhosting.com/ross/typo3temp/9b4da1588d.jpg"><br>
+*
+
 ### Thanks to Garagem for initial link to smartphone microscope hacks, here are some more<br>
 * [http://www.instructables.com/id/10-Smartphone-to-digital-microscope-conversion/](http://www.instructables.com/id/10-Smartphone-to-digital-microscope-conversion/)<br>
 * [http://www.wired.com/2011/03/diy-cellphone-microscope/](http://www.wired.com/2011/03/diy-cellphone-microscope/)<br>
