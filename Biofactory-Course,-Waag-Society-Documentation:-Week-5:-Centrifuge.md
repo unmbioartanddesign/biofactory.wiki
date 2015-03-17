@@ -9,6 +9,7 @@ Notes: <br>
 * Species vs strains: genus: Bacteria, Archaea, Eukaryota<br>
 * ATTC largest database of strains, Carolina cells many strains<br>
 * 16s rna is standard gene to sequence<br>
+* Open DropBot: electrowetting, droplet moves through electrodes<br>
 
 ## Some Local Research:<br>
 
