@@ -1,6 +1,6 @@
 [Spring 2015 Biofactory Course, Waag Society](https://github.com/unmbioartanddesign/biofactory/wiki)
 
-# Documentation: Week 7: <br>
+# Documentation: Week 7: Spectrometer<br>
 
 ## Growth and Production overview<br>
 Notes: <br>
