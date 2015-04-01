@@ -10,3 +10,6 @@
 
 ### Design and Art project inspiration<br>
 * Miriam Simun [http://www.miriamsimun.com](http://www.miriamsimun.com)<br>
+* Amy Congdon Biocouture [https://vimeo.com/69685474](https://vimeo.com/69685474), [http://www.amycongdon.com/work/](http://www.amycongdon.com/work/)<br>
+* Chloé Rutzerveld 3D printed biological material [http://www.dezeen.com/2015/02/26/movie-3d-printed-food-living-organisms-chloe-rutzerveld-edible-growth/](http://www.dezeen.com/2015/02/26/movie-3d-printed-food-living-organisms-chloe-rutzerveld-edible-growth/)<br>
+* Plant-e plant energy [http://plant-e.com/plant-e-update/2015.html](http://plant-e.com/plant-e-update/2015.html)<br>
