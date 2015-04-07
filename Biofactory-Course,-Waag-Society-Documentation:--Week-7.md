@@ -7,4 +7,7 @@
 
 ### Design and Art project inspiration<br>
 * Supergas: inflatable bioreactor by Superflux [http://www.superflex.net/tools/supergas/](http://www.superflex.net/tools/supergas/)<br>
-* 
+* MycoTex [http://neffa.nl/portfolio/mycotex/](http://neffa.nl/portfolio/mycotex/)<br>
+* CaCO3 [http://www.vailly.com/projects/caco3/](http://www.vailly.com/projects/caco3/)<br>
+* Coleoptera [http://www.aagjehoekstra.nl/coleoptera.php](http://www.aagjehoekstra.nl/coleoptera.php)<br>
+* Myx [http://jonasedvard.dk/work/myx/](http://jonasedvard.dk/work/myx/)<br>
