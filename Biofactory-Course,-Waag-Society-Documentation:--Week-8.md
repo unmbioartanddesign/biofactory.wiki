@@ -4,6 +4,7 @@
 
 ## Technical links:<br>
 * OpenFlux [http://openflux.sourceforge.net](http://openflux.sourceforge.net)<br>
+* Free Visualization of Systems Biology Markup Language (SBML) files for Flux analysis on Mac: [http://celldesigner.org/download40.html](http://celldesigner.org/download40.html)<br>
 
 ### Design and Art project inspiration<br>
 * Supergas: inflatable bioreactor by Superflux [http://www.superflex.net/tools/supergas/](http://www.superflex.net/tools/supergas/)<br>
