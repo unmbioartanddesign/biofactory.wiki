@@ -5,8 +5,8 @@
 ## Adam Brown - "Transmutation, Vitalism and Agency"
 [http://waag.org/nl/event/lecture-adam-brown](http://waag.org/nl/event/lecture-adam-brown)<br>
 
-## Technical links:<br>
-* Recent report: From Citizen Science to Do-it-yourself Science<br>
+## Links:<br>
+* Recent report: From Citizen Science to Do-it-yourself Science [http://publications.jrc.ec.europa.eu/repository/bitstream/JRC93942/ldna27095enn.pdf](http://publications.jrc.ec.europa.eu/repository/bitstream/JRC93942/ldna27095enn.pdf)<br>
 
 ### Design and Art project inspiration<br>
 * <br>
