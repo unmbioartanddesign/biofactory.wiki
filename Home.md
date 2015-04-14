@@ -10,3 +10,4 @@ Spring 2015 Biofactory Course, Waag Society
 [Week 5: March 17](https://github.com/unmbioartanddesign/biofactory/wiki/Biofactory-Course,-Waag-Society-Documentation:--Week-5)<br>
 [Week 7: March 31](https://github.com/unmbioartanddesign/biofactory/wiki/Biofactory-Course,-Waag-Society-Documentation:--Week-7)<br>
 [Week 8: April 7](https://github.com/unmbioartanddesign/biofactory/wiki/Biofactory-Course,-Waag-Society-Documentation:--Week-8)
+[Week 9: April 14](https://github.com/unmbioartanddesign/biofactory/wiki/Biofactory-Course,-Waag-Society-Documentation:--Week-9)
